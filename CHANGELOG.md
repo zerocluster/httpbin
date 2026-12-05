@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.13.0 (2026-12-05)
+
+**New features**:
+
+- \[MINOR] feat: rename env.name to env.appName (● [50e4e22](https://github.com/zerocluster/httpbin/commit/50e4e22); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [9fc8411](https://github.com/zerocluster/httpbin/commit/9fc8411), [fdca339](https://github.com/zerocluster/httpbin/commit/fdca339); 👬 zdm)
+
+Compare with the previous release: [v1.12.12...v1.13.0](https://github.com/zerocluster/httpbin/compare/v1.12.12...v1.13.0)
+
 ### v1.12.12 (2026-12-04)
 
 **Other changes**:
