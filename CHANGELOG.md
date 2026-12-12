@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.13.4 (2026-12-12)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename app services to environments (● [07eb156](https://github.com/zerocluster/httpbin/commit/07eb156); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [8616232](https://github.com/zerocluster/httpbin/commit/8616232); 👬 zdm)
+
+Compare with the previous release: [v1.13.3...v1.13.4](https://github.com/zerocluster/httpbin/compare/v1.13.3...v1.13.4)
+
 ### v1.13.3 (2026-12-11)
 
 **Other changes**:
