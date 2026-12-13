@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.13.5 (2026-12-13)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: add app required components (● [acd4fe7](https://github.com/zerocluster/httpbin/commit/acd4fe7); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [72f1a52](https://github.com/zerocluster/httpbin/commit/72f1a52); 👬 zdm)
+
+Compare with the previous release: [v1.13.4...v1.13.5](https://github.com/zerocluster/httpbin/compare/v1.13.4...v1.13.5)
+
 ### v1.13.4 (2026-12-12)
 
 **Code refactoring**:
