@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.13.9 (2026-12-16)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: replace nginx component with proxy configuration (● [13a3df3](https://github.com/zerocluster/httpbin/commit/13a3df3); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [b0220d9](https://github.com/zerocluster/httpbin/commit/b0220d9); 👬 zdm)
+
+Compare with the previous release: [v1.13.8...v1.13.9](https://github.com/zerocluster/httpbin/compare/v1.13.8...v1.13.9)
+
 ### v1.13.8 (2026-12-14)
 
 **Other changes**:
