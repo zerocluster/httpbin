@@ -1,5 +1,17 @@
 # Changelog
 
+### v1.13.12 (2026-12-19)
+
+**Bug fixes**:
+
+- \[PATCH] fix: rename environments to configurations (● [d43968d](https://github.com/zerocluster/httpbin/commit/d43968d); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [81769de](https://github.com/zerocluster/httpbin/commit/81769de), [2602c92](https://github.com/zerocluster/httpbin/commit/2602c92); 👬 zdm)
+
+Compare with the previous release: [v1.13.11...v1.13.12](https://github.com/zerocluster/httpbin/compare/v1.13.11...v1.13.12)
+
 ### v1.13.11 (2026-12-18)
 
 **Other changes**:
